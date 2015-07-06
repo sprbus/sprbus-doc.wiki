@@ -10,7 +10,7 @@
    <div>this is a div block</div>
 ```
 <div class="row">
-    <div class="span8">
+    <div class="span12">
     <table class="table table-hover">
    <tr>
       <td>John</td>
