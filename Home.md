@@ -9,8 +9,9 @@
 ```html
    <div>this is a div block</div>
 ```
-
-<table class="table table-hover">
+<div class="row">
+    <div class="span4">
+    <table class="table table-hover">
    <tr>
       <td>John</td>
       <td>Smith</td>
@@ -30,3 +31,6 @@
       <td>Lincoln</td>
    </tr>
 </table>
+    </div>
+</div>
+
