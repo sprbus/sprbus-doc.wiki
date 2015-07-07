@@ -52,3 +52,8 @@ baz | baz  | baz
 > > 是的
 > + 第一条
 > - 第二条
+
+
+  <div class="footer">
+        &copy; 2004 Foo <font style="color:red;" color="red">Corporation</font>
+    </div>
